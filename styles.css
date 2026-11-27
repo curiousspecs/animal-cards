@@ -1,1 +1,35 @@
 /* add your CSS here */
+#status {
+  color: red;
+  font-weight: bold;
+}
+
+.fact {
+  font-weight: bold;
+}
+
+.interesting {
+  font-style: italic;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 400px;
+  border: 1px solid lightgrey;
+  padding: 10px;
+  box-shadow: 0px 10px 10px 0px lightgrey;
+}
+
+.description {
+  width: 380px;
+  border: 1px solid lightgrey;
+  padding: 10px;
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
